@@ -1,0 +1,192 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f3f978; /* Outer yellow border */
+  padding: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2933;
+}
+
+.page-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #93cef9; /* Main light-blue canvas */
+  padding: 20px 32px 32px;
+}
+
+/* Header */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 16px;
+}
+
+.logo-title {
+  display: block;
+  font-family: Georgia, serif;
+  font-weight: bold;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.logo-sub {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.navbar nav a {
+  text-decoration: none;
+  color: #1f2933;
+  margin-left: 24px;
+  font-size: 14px;
+}
+
+.navbar nav a.active {
+  text-decoration: underline;
+}
+
+/* Hero */
+.hero {
+  background: url("images/hero-bread.jpg") center/cover no-repeat;
+  background-color: #e8d5c4; /* Fallback color before image is added */
+  border-radius: 4px;
+  padding: 48px 40px;
+  margin-bottom: 48px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: normal;
+  line-height: 1.25;
+  margin-bottom: 24px;
+  color: #111;
+}
+
+.btn-green {
+  display: inline-block;
+  background-color: #639e73;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  padding: 10px 24px;
+  border-radius: 20px;
+}
+
+/* 4-Column Menu Grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 56px;
+}
+
+.card {
+  background-color: #7eb8e5;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+  background-color: #ccc;
+}
+
+.card-body {
+  padding: 12px;
+  font-size: 11px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-body h3 {
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.card-body p {
+  line-height: 1.4;
+  margin-bottom: 12px;
+  flex-grow: 1;
+}
+
+.price {
+  font-weight: bold;
+}
+
+/* About Section */
+.about {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 56px;
+}
+
+.about img {
+  width: 100%;
+  border-radius: 4px;
+  background-color: #ccc;
+}
+
+.about-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-text h2 {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-weight: normal;
+  margin-bottom: 12px;
+}
+
+.about-text p {
+  font-size: 12px;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.align-right {
+  align-self: flex-end;
+}
+
+/* Footer */
+.footer {
+  background-color: #6b6855;
+  color: #ffffff;
+  padding: 28px 36px;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 24px;
+  font-size: 11px;
+}
+
+.footer h4 {
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.footer p {
+  line-height: 1.6;
+}
+
+.social-links a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-right: 10px;
+  font-weight: bold;
+}
