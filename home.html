@@ -5,281 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hearth & Crust Butter Bread Co.</title>
   <style>
-    :root {
-      --border-yellow: #f4fa73;
-      --bg-blue: #90c6fb;
-      --card-blue: #7ab5f5;
-      --btn-green: #69a870;
-      --btn-green-hover: #58915e;
-      --footer-olive: #6f7556;
-      --text-dark: #2c353d;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      background-color: #1a1a1a;
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      color: var(--text-dark);
-      display: flex;
-      justify-content: center;
-      padding: 20px;
-    }
-
-    /* Outer Yellow Frame */
-    .page-wrapper {
-      width: 100%;
-      max-width: 900px;
-      background-color: var(--border-yellow);
-      padding: 24px;
-    }
-
-    /* Main Blue Container */
-    .main-container {
-      background-color: var(--bg-blue);
-      overflow: hidden;
-    }
-
-    /* Header & Navigation */
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 20px 32px;
-    }
-
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .logo-title {
-      font-family: Georgia, serif;
-      font-size: 16px;
-      font-weight: bold;
-      letter-spacing: 0.5px;
-    }
-
-    .logo-sub {
-      font-size: 9px;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      color: #46535e;
-    }
-
-    nav {
-      display: flex;
-      gap: 28px;
-      font-size: 13px;
-    }
-
-    nav a {
-      text-decoration: none;
-      color: var(--text-dark);
-      padding-bottom: 3px;
-    }
-
-    nav a.active {
-      border-bottom: 1.5px solid var(--text-dark);
-    }
-
-    /* Hero Section */
-    .hero {
-      position: relative;
-      height: 360px;
-      background: linear-gradient(to right, rgba(255, 255, 255, 0.92) 32%, rgba(255, 255, 255, 0.1) 65%),
-                  url('https://unsplash.com') center/cover no-repeat;
-      display: flex;
-      align-items: center;
-      padding: 0 50px;
-    }
-
-    .hero-content {
-      max-width: 300px;
-    }
-
-    .hero h1 {
-      font-family: Georgia, serif;
-      font-size: 32px;
-      line-height: 1.25;
-      font-weight: normal;
-      color: #1f2429;
-      margin-bottom: 28px;
-    }
-
-    .btn {
-      display: inline-block;
-      background-color: var(--btn-green);
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      padding: 12px 26px;
-      border-radius: 25px;
-      transition: background-color 0.2s ease;
-    }
-
-    .btn:hover {
-      background-color: var(--btn-green-hover);
-    }
-
-    /* Product Cards Grid */
-    .products-section {
-      padding: 60px 32px;
-    }
-
-    .product-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-
-    .card {
-      background-color: var(--card-blue);
-      border-radius: 10px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
-    }
-
-    .card img {
-      width: 100%;
-      height: 125px;
-      object-fit: cover;
-    }
-
-    .card-body {
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      flex-grow: 1;
-      justify-content: space-between;
-    }
-
-    .card-title {
-      font-size: 12px;
-      font-weight: bold;
-      margin-bottom: 6px;
-    }
-
-    .card-desc {
-      font-size: 10px;
-      line-height: 1.4;
-      color: #2f3b47;
-      margin-bottom: 16px;
-    }
-
-    .card-price {
-      font-size: 10px;
-      font-weight: bold;
-    }
-
-    /* About Section */
-    .about-section {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: 28px;
-      padding: 20px 32px 60px;
-      align-items: center;
-    }
-
-    .about-section img {
-      width: 100%;
-      height: 290px;
-      object-fit: cover;
-    }
-
-    .about-content h2 {
-      font-family: Georgia, serif;
-      font-size: 22px;
-      font-weight: normal;
-      margin-bottom: 16px;
-      color: #465564;
-    }
-
-    .about-content p {
-      font-size: 12px;
-      line-height: 1.6;
-      margin-bottom: 32px;
-      color: #2f3b47;
-    }
-
-    /* Footer */
-    footer {
-      background-color: var(--footer-olive);
-      color: #ffffff;
-      padding: 36px 50px;
-      display: grid;
-      grid-template-columns: 1.2fr 1fr 1fr;
-      gap: 24px;
-      font-size: 11px;
-    }
-
-    .footer-logo .logo-title {
-      color: #ffffff;
-      font-size: 14px;
-    }
-
-    .footer-logo .logo-sub {
-      color: #d6dbc8;
-    }
-
-    .footer-heading {
-      font-weight: bold;
-      text-transform: uppercase;
-      letter-spacing: 0.8px;
-      margin-bottom: 12px;
-      font-size: 11px;
-    }
-
-    .hours-table {
-      width: 100%;
-      max-width: 180px;
-      border-collapse: collapse;
-      font-size: 10px;
-      color: #e8ece0;
-    }
-
-    .hours-table td {
-      padding: 2px 0;
-    }
-
-    .social-icons {
-      display: flex;
-      gap: 10px;
-    }
-
-    .social-icons a {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 24px;
-      height: 24px;
-      background-color: #ffffff;
-      color: var(--footer-olive);
-      border-radius: 4px;
-      text-decoration: none;
-      font-weight: bold;
-      font-size: 12px;
-    }
-
-    /* Responsive Adjustments */
-    @media (max-width: 768px) {
-      .product-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .about-section, footer {
-        grid-template-columns: 1fr;
-      }
-    }
+    
   </style>
 </head>
 <body>
@@ -300,9 +26,9 @@
           </div>
         </div>
         <nav>
-          <a href="#" class="active">Home</a>
-          <a href="#menu">Menu</a>
-          <a href="#contact">Contact</a>
+          <a href="home.html">Home</a>
+          <a href="menu.html">Menu</a>
+          <a href="contact.html">Contact</a>
         </nav>
       </header>
 
@@ -310,7 +36,7 @@
       <section class="hero">
         <div class="hero-content">
           <h1>Fresh<br>types of<br>Breads,<br>Baked Daily.</h1>
-          <a href="#menu" class="btn">View Our Menu</a>
+          <a href="menu.html" class="btn">View Our Menu</a>
         </div>
       </section>
 
@@ -318,10 +44,10 @@
       <section id="menu" class="products-section">
         <div class="product-grid">
           <div class="card">
-            <img src="https://unsplash.com" alt="Garlic Herb Loaf">
+            <img src="images/Garlic Bread.png" alt="Garlic Bread">
             <div class="card-body">
               <div>
-                <div class="card-title">Garlic Herb Bread</div>
+                <div class="card-title">Garlic Bread</div>
                 <div class="card-desc">Freshly toasted artisan slices brushed with roasted garlic butter and parsley.</div>
               </div>
               <div class="card-price">$6.50</div>
@@ -329,10 +55,10 @@
           </div>
 
           <div class="card">
-            <img src="https://unsplash.com" alt="Artisan Baguette">
+            <img src="images/French Bread.png" alt="French Bread">
             <div class="card-body">
               <div>
-                <div class="card-title">Artisan Baguette</div>
+                <div class="card-title">French Bread</div>
                 <div class="card-desc">Crisp golden crust with a soft, airy center baked fresh every morning.</div>
               </div>
               <div class="card-price">$5.00</div>
@@ -340,22 +66,22 @@
           </div>
 
           <div class="card">
-            <img src="https://unsplash.com" alt="Country Rye">
+            <img src="images/Banana Bread.png" alt="Banana Bread">
             <div class="card-body">
               <div>
-                <div class="card-title">Country Rye Loaf</div>
-                <div class="card-desc">Hearty whole-grain rye with a rich, earthy flavor perfect for sandwiches.</div>
+                <div class="card-title">Banana Bread</div>
+                <div class="card-desc">Moist, sweet, cake-like, made with ripe mashed bananas.</div>
               </div>
               <div class="card-price">$7.25</div>
             </div>
           </div>
 
           <div class="card">
-            <img src="https://unsplash.com" alt="Honey Brioche">
+            <img src="images/Pumpkin Bread.png" alt="Pumpkin Bread">
             <div class="card-body">
               <div>
-                <div class="card-title">Honey Butter Loaf</div>
-                <div class="card-desc">Sweet, tender crumb made with locally sourced wildflower honey and creamery butter.</div>
+                <div class="card-title">Pumpkin Bread</div>
+                <div class="card-desc">Moist, sweet, made with pumpkin, and autumn spices.</div>
               </div>
               <div class="card-price">$6.75</div>
             </div>
@@ -365,14 +91,13 @@
 
       <!-- About Section -->
       <section class="about-section">
-        <img src="https://unsplash.com" alt="Fresh loaves cooling on bakery racks">
+        <img src="images/Bakery.png" alt="Fresh loaves cooling on bakery racks">
         <div class="about-content">
           <h2>About Our Bakery</h2>
           <p>Texas, which highlights using all-natural, locally grown and produced ingredients for sweet cakes, fluffy breads, and delicious desserts.</p>
-          <a href="#menu" class="btn">View Menu</a>
+          <a href="menu.html" class="btn">View Menu</a>
         </div>
       </section>
-
       <!-- Footer -->
       <footer id="contact">
         <div class="logo footer-logo">
