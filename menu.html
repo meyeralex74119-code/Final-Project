@@ -3,33 +3,34 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hearth & Crust - Our Dessert Menu</title>
+  <title>Hearth & Crust - Dessert Menu</title>
   <link rel="stylesheet" href="styles.css">
   <!-- Google Fonts for Serif Headings and Clean Sans-Serif Body -->
   <link href="https://googleapis.com" rel="stylesheet">
 </head>
 <body>
 
-  <!-- Main Sky-Blue Container -->
   <div class="main-container">
     
-    <!-- Header / Navbar -->
+    <!-- Header / Navigation -->
     <header class="navbar">
       <div class="brand">
-        <!-- Leaf/Wheat SVG Icon -->
-        <svg class="logo-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M32 60V12M32 18C26 10 16 12 16 20C16 26 26 26 32 22M32 18C38 10 48 12 48 20C48 26 38 26 32 22M32 32C24 24 12 26 12 35C12 42 24 42 32 36M32 32C40 24 52 26 52 35C52 42 40 42 32 36M32 46C26 40 18 42 18 48C18 53 26 53 32 49M32 46C38 40 46 42 46 48C46 53 38 53 32 49"/>
+        <!-- Simple SVG Wheat/Leaf Emblem -->
+        <svg class="logo-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M32 58V10M32 45C22 45 16 38 16 30C24 30 32 37 32 45ZM32 35C42 35 48 28 48 20C40 20 32 27 32 35ZM32 25C22 25 16 18 16 10C24 10 32 17 32 25ZM32 45C42 45 48 38 48 30C40 30 32 37 32 45Z"/>
         </svg>
         <div class="brand-text">
-          <h1>HEARTH & CRUST</h1>
-          <span>BUTTER BREAD CO</span>
+          <h1>HEARTH &amp; CRUST</h1>
+          <span>BUTTER BREAD.CO</span>
         </div>
       </div>
 
-      <nav class="nav-links">
-        <a href="#">Home</a>
-        <a href="#" class="active">Menu</a>
-        <a href="#">Contact</a>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#" class="active">Menu</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
       </nav>
     </header>
 
@@ -38,8 +39,8 @@
       <h2>Our Dessert Menu</h2>
       <div class="divider">
         <span class="line"></span>
-        <svg class="divider-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M32 58V14M32 20C26 12 16 14 16 22C16 28 26 28 32 24M32 20C38 12 48 14 48 22C48 28 38 28 32 24M32 34C24 26 12 28 12 37C12 44 24 44 32 38M32 34C40 26 52 28 52 37C52 44 40 44 32 38"/>
+        <svg class="divider-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M32 58V10M32 45C22 45 16 38 16 30C24 30 32 37 32 45ZM32 35C42 35 48 28 48 20C40 20 32 27 32 35ZM32 25C22 25 16 18 16 10C24 10 32 17 32 25ZM32 45C42 45 48 38 48 30C40 30 32 37 32 45Z"/>
         </svg>
         <span class="line"></span>
       </div>
@@ -47,6 +48,7 @@
 
     <!-- Dessert Grid -->
     <section class="menu-grid">
+      
       <!-- Card 1 -->
       <div class="menu-card">
         <img src="https://unsplash.com" alt="Marble Cake">
@@ -92,8 +94,8 @@
         <img src="https://unsplash.com" alt="Chocolate Cake">
         <div class="card-content">
           <h3>Chocolate Cake</h3>
-          <p>Deep, intense chocolate taste, and light & fluffy.</p>
-          <span class="price">$7.00</span>
+          <p>Deep, intense chocolate taste, and light &amp; fluffy.</p>
+          <span class="price">$3.00</span>
         </div>
       </div>
 
@@ -106,15 +108,16 @@
           <span class="price">$7.00</span>
         </div>
       </div>
+
     </section>
 
     <!-- Bakery Hours Section -->
     <section class="hours-section">
       <h2>Bakery Hours</h2>
-      <div class="divider small-divider">
+      <div class="divider">
         <span class="line"></span>
-        <svg class="divider-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M32 58V14M32 20C26 12 16 14 16 22C16 28 26 28 32 24M32 20C38 12 48 14 48 22C48 28 38 28 32 24M32 34C24 26 12 28 12 37C12 44 24 44 32 38M32 34C40 26 52 28 52 37C52 44 40 44 32 38"/>
+        <svg class="divider-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M32 58V10M32 45C22 45 16 38 16 30C24 30 32 37 32 45ZM32 35C42 35 48 28 48 20C40 20 32 27 32 35ZM32 25C22 25 16 18 16 10C24 10 32 17 32 25ZM32 45C42 45 48 38 48 30C40 30 32 37 32 45Z"/>
         </svg>
         <span class="line"></span>
       </div>
@@ -129,9 +132,9 @@
         </thead>
         <tbody>
           <tr>
-            <td>Thursday</td>
+            <td>Tuesday</td>
             <td>8am-2pm</td>
-            <td>Free Loaves</td>
+            <td>Free Latte</td>
           </tr>
           <tr>
             <td>Friday</td>
@@ -145,32 +148,28 @@
   </div>
 
   <!-- Footer -->
-  <footer class="footer-container">
-    <div class="footer-brand">
-      <svg class="logo-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
-        <path d="M32 60V12M32 18C26 10 16 12 16 20C16 26 26 26 32 22M32 18C38 10 48 12 48 20C48 26 38 26 32 22M32 32C24 24 12 26 12 35C12 42 24 42 32 36M32 32C40 24 52 26 52 35C52 42 40 42 32 36"/>
+  <footer class="site-footer">
+    <div class="footer-col brand-col">
+      <svg class="logo-icon-white" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+        <path d="M32 58V10M32 45C22 45 16 38 16 30C24 30 32 37 32 45ZM32 35C42 35 48 28 48 20C40 20 32 27 32 35ZM32 25C22 25 16 18 16 10C24 10 32 17 32 25ZM32 45C42 45 48 38 48 30C40 30 32 37 32 45Z"/>
       </svg>
       <div>
-        <h3>HEARTH & CRUST</h3>
-        <span>BUTTER BREAD CO</span>
+        <h4>HEARTH &amp; CRUST</h4>
+        <span>BUTTER BREAD.CO</span>
       </div>
     </div>
 
-    <div class="footer-divider"></div>
-
-    <div class="footer-hours">
+    <div class="footer-col hours-col">
       <h4>HOURS</h4>
       <ul>
-        <li><span>Tue-Fri</span> <span>8am-2pm</span></li>
-        <li><span>Tue-Fri</span> <span>8am-2pm</span></li>
-        <li><span>Tue-Fri</span> <span>8am-2pm</span></li>
-        <li><span>Tue-Fri</span> <span>8am-2pm</span></li>
+        <li>Tue–Fri <span>8am–2pm</span></li>
+        <li>Tue–Fri <span>8am–2pm</span></li>
+        <li>Tue–Fri <span>8am–2pm</span></li>
+        <li>Tue–Fri <span>8am–2pm</span></li>
       </ul>
     </div>
 
-    <div class="footer-divider"></div>
-
-    <div class="footer-social">
+    <div class="footer-col social-col">
       <h4>CONNECT</h4>
       <div class="social-icons">
         <a href="#" aria-label="Facebook">f</a>
