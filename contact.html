@@ -1,127 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hearth & Crust - Butter Bread Co.</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Hearth & Crust</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
   <div class="page-wrapper">
-    
-    <!-- Header Navigation -->
-    <header class="site-header">
-      <div class="logo">
-        <!-- Simple Wheat SVG Icon -->
-        <div class="logo-text">
+    <!-- Header -->
+    <header class="navbar">
+      <div class="brand">
+        <div>
           <div class="brand-title"><img src="images/LOGO.png" alt="Hearth & Crust"></div>
         </div>
       </div>
       <nav>
-          <a href="home.html">Home</a>
-          <a href="menu.html">Menu</a>
-          <a href="contact.html">Contact</a>
-        </nav>
+        <ul class="nav-links">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
     </header>
 
-    <!-- Hero Banner -->
-    <section class="hero-section">
-      <div class="hero-overlay-card">
-        <h1>Come visit our bakery.</h1>
-        <p>We’d love to see you in person. Stop by for fresh bread and home-baked goods.</p>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Fresh<br>types of<br>Breads,<br>Baked Daily.</h1>
+        <a href="menu.html" class="btn-primary">View Our Menu</a>
       </div>
     </section>
 
-    <!-- Main Content Area (Info Cards + Contact Form) -->
-    <main class="main-content">
-      
-      <!-- 3 Info Cards -->
-      <section class="info-cards">
-        <div class="card">
-          <div class="card-icon">
-            <!-- Pin Icon -->
+    <!-- Featured Products -->
+    <section class="products-section">
+      <div class="products-grid">
+        <article class="product-card">
+          <div class="card-body">
+            <h3 class="card-title">Garlic Bread</h3>
+            <p class="card-desc">Freshly baked with garlic, butter, and herbs.</p>
+            <div class="card-price">$5.99</div>
           </div>
-          <h3>Location</h3>
-          <p>123 Flour Lane<br>Temple, TX 76501</p>
-        </div>
+        </article>
 
-        <div class="card">
-          <div class="card-icon">
-            <!-- Clock Icon -->
+        <article class="product-card">
+          <div class="card-body">
+            <h3 class="card-title">French Bread</h3>
+            <p class="card-desc">Crisp golden crust with a soft, airy interior.</p>
+            <div class="card-price">$4.49</div>
           </div>
-          <h3>Hours</h3>
-          <p>Tue–Fri 8:00am–5:00pm</p>
-        </div>
+        </article>
 
-        <div class="card">
-          <div class="card-icon">
-            <!-- Mail Icon -->
+        <article class="product-card">
+          <div class="card-body">
+            <h3 class="card-title">Banana Bread</h3>
+            <p class="card-desc">Sweet, moist loaf made with ripe bananas.</p>
+            <div class="card-price">$6.99</div>
           </div>
-          <h3>Email/Phone</h3>
-          <p>hello@sweetbreads.com<br>123-456-7890</p>
-        </div>
-      </section>
+        </article>
 
-      <!-- Contact Form Section -->
-      <section class="contact-form-section">
-        <h2>Send Us a Message</h2>
-        
-        <div class="divider">
-          <span class="line"></span>
-          <span class="line"></span>
-        </div>
-
-        <form class="contact-form">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="name">Name</label>
-              <input type="text" id="name" placeholder="Your Name">
-            </div>
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" placeholder="Your Email">
-            </div>
-          </div>
-
-          <div class="form-group message-group">
-            <label for="message">Message</label>
-            <textarea id="message" rows="5" placeholder="Your Message"></textarea>
-          </div>
-
-          <button type="submit" class="submit-btn">Send Message</button>
-        </form>
-      </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-      <div class="footer-col footer-brand">
-        <div class="logo-text">
-          <span class="brand-name">HEARTH & CRUST</span>
-          <span class="brand-sub">BUTTER BREAD CO</span>
-        </div>
+  <!-- Footer -->
+  <footer class="footer-wrapper">
+    <div class="brand footer-brand">
+      <div>
+        <div class="brand-title">HEARTH &amp; CRUST</div>
+        <div class="brand-subtitle">BUTTER BREAD CO</div>
       </div>
+    </div>
 
-      <div class="footer-col footer-hours">
-        <h4>HOURS</h4>
-        <ul>
-          <li><span>Tue–Fri</span><span>8am–5pm</span></li>
-          <li><span>Sat</span><span>8am–3pm</span></li>
-          <li><span>Sun</span><span>8am–2pm</span></li>
-          <li><span>Mon</span><span>Closed</span></li>
-        </ul>
+    <div>
+      <div class="footer-heading">Hours</div>
+      <ul class="hours-list">
+        <li><span>Tue–Fri</span><span>8am–5pm</span></li>
+        <li><span>Sat</span><span>8am–3pm</span></li>
+        <li><span>Sun–Mon</span><span>Closed</span></li>
+      </ul>
+    </div>
+
+    <div>
+      <div class="footer-heading">Connect</div>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">o</a>
+        <a href="#" aria-label="YouTube">▶</a>
       </div>
+    </div>
+  </footer>
 
-      <div class="footer-col footer-connect">
-        <h4>CONNECT</h4>
-        <div class="social-icons">
-          <a href="#" aria-label="Facebook">f</a>
-          <a href="#" aria-label="Instagram">◎</a>
-          <a href="#" aria-label="YouTube">▶</a>
-        </div>
-      </div>
-    </footer>
-
-  </div>
 </body>
 </html>

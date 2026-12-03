@@ -1,165 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Menu - Hearth & Crust</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home - Hearth & Crust</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
 
-  <div class="main-container">
-    
-    <!-- Header / Navigation -->
+  <div class="page-wrapper">
+    <!-- Header -->
     <header class="navbar">
       <div class="brand">
-        <!-- Simple SVG Wheat/Leaf Emblem -->
-        <div class="brand-text">
+        <div>
           <div class="brand-title"><img src="images/LOGO.png" alt="Hearth & Crust"></div>
         </div>
       </div>
       <nav>
-          <a href="home.html">Home</a>
-          <a href="menu.html">Menu</a>
-          <a href="contact.html">Contact</a>
-        </nav>
+        <ul class="nav-links">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
     </header>
 
-    <!-- Menu Title Section -->
-    <section class="section-header">
-      <h2>Our Dessert Menu</h2>
-      <div class="divider">
-        <span class="line"></span>
-        <span class="line"></span>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Fresh<br>types of<br>Breads,<br>Baked Daily.</h1>
+        <a href="menu.html" class="btn-primary">View Our Menu</a>
       </div>
     </section>
 
-    <!-- Dessert Grid -->
-    <section class="menu-grid">
-      
-      <!-- Card 1 -->
-      <div class="menu-card">
-        <img src="https://unsplash.com" alt="Marble Cake">
-        <div class="card-content">
-          <h3>Marble Cake</h3>
-          <p>Sweet, tasty, pretty patterns, and delicious flavor.</p>
-          <span class="price">$5.00</span>
-        </div>
-      </div>
+    <!-- Featured Products -->
+    <section class="products-section">
+      <div class="products-grid">
+        <article class="product-card">
+          <img src="images/Garlic Bread.png" alt="Garlic Bread">
+          <div class="card-body">
+            <h3 class="card-title">Garlic Bread</h3>
+            <p class="card-desc">Freshly baked with garlic, butter, and herbs.</p>
+            <div class="card-price">$5.99</div>
+          </div>
+        </article>
 
-      <!-- Card 2 -->
-      <div class="menu-card">
-        <img src="https://unsplash.com" alt="Blue Berry Bread">
-        <div class="card-content">
-          <h3>Blue Berry Bread</h3>
-          <p>Moist, tart, made with fresh blue berries.</p>
-          <span class="price">$5.00</span>
-        </div>
-      </div>
+        <article class="product-card">
+          <img src="images/French Bread.png" alt="French Bread">
+          <div class="card-body">
+            <h3 class="card-title">French Bread</h3>
+            <p class="card-desc">Crisp golden crust with a soft, airy interior.</p>
+            <div class="card-price">$4.49</div>
+          </div>
+        </article>
 
-      <!-- Card 3 -->
-      <div class="menu-card">
-        <img src="https://unsplash.com" alt="Bread Pudding">
-        <div class="card-content">
-          <h3>Bread Pudding</h3>
-          <p>Flavor, day old, comes with maple syrup.</p>
-          <span class="price">$5.00</span>
-        </div>
-      </div>
+        <article class="product-card">
+          <img src="images/Banana Bread.png" alt="Banana Bread">
+          <div class="card-body">
+            <h3 class="card-title">Banana Bread</h3>
+            <p class="card-desc">Sweet, moist loaf made with ripe bananas.</p>
+            <div class="card-price">$6.99</div>
+          </div>
+        </article>
 
-      <!-- Card 4 -->
-      <div class="menu-card">
-        <img src="https://unsplash.com" alt="Cheesecake">
-        <div class="card-content">
-          <h3>Cheesecake</h3>
-          <p>Sweet, smooth, dense, and comes with fruit of your choice.</p>
-          <span class="price">$7.00</span>
-        </div>
+        <article class="product-card">
+          <img src="images/Pumpkin Bread.png" alt="Pumpkin Bread">
+          <div class="card-body">
+            <h3 class="card-title">Pumpkin Bread</h3>
+            <p class="card-desc">Spiced pumpkin loaf baked with warm autumn flavors.</p>
+            <div class="card-price">$6.99</div>
+          </div>
+        </article>
       </div>
-
-      <!-- Card 5 -->
-      <div class="menu-card">
-        <img src="https://unsplash.com" alt="Chocolate Cake">
-        <div class="card-content">
-          <h3>Chocolate Cake</h3>
-          <p>Deep, intense chocolate taste, and light &amp; fluffy.</p>
-          <span class="price">$3.00</span>
-        </div>
-      </div>
-
-      <!-- Card 6 -->
-      <div class="menu-card">
-        <img src="https://unsplash.com" alt="Concha">
-        <div class="card-content">
-          <h3>Concha</h3>
-          <p>Pillowy and spongy, airy, and fresh from Mexico.</p>
-          <span class="price">$7.00</span>
-        </div>
-      </div>
-
     </section>
 
-    <!-- Bakery Hours Section -->
-    <section class="hours-section">
-      <h2>Bakery Hours</h2>
-      <div class="divider">
-        <span class="line"></span>
-        <svg class="divider-icon" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
-          <path d="M32 58V10M32 45C22 45 16 38 16 30C24 30 32 37 32 45ZM32 35C42 35 48 28 48 20C40 20 32 27 32 35ZM32 25C22 25 16 18 16 10C24 10 32 17 32 25ZM32 45C42 45 48 38 48 30C40 30 32 37 32 45Z"/>
-        </svg>
-        <span class="line"></span>
+    <!-- About Section -->
+    <section class="about-section">
+      <div class="about-image">
+        <img src="images/Bakery.png" alt="Loaves cooling on bakery racks">
       </div>
-
-      <table class="hours-table">
-        <thead>
-          <tr>
-            <th>Days</th>
-            <th>Hours</th>
-            <th>Special</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Tuesday</td>
-            <td>8am-2pm</td>
-            <td>Free Latte</td>
-          </tr>
-          <tr>
-            <td>Friday</td>
-            <td>8am-2pm</td>
-            <td>Sweet Special</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="about-content">
+        <h2>About Our Bakery</h2>
+        <p>Texas, which highlights using all-natural, locally grown and produced ingredients for sweet cakes, fluffy breads, and delicious desserts.</p>
+        <a href="#" class="btn-primary">View Menu</a>
+      </div>
     </section>
-
   </div>
 
   <!-- Footer -->
-  <footer class="site-footer">
-    <div class="footer-col brand-col">
-      <svg class="logo-icon-white" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
-        <path d="M32 58V10M32 45C22 45 16 38 16 30C24 30 32 37 32 45ZM32 35C42 35 48 28 48 20C40 20 32 27 32 35ZM32 25C22 25 16 18 16 10C24 10 32 17 32 25ZM32 45C42 45 48 38 48 30C40 30 32 37 32 45Z"/>
-      </svg>
+  <footer class="footer-wrapper">
+    <div class="brand footer-brand">
       <div>
-        <h4>HEARTH &amp; CRUST</h4>
-        <span>BUTTER BREAD.CO</span>
+        <div class="brand-title">HEARTH &amp; CRUST</div>
+        <div class="brand-subtitle">BUTTER BREAD CO</div>
       </div>
     </div>
 
-    <div class="footer-col hours-col">
-      <h4>HOURS</h4>
-      <ul>
-        <li>Tue–Fri <span>8am–2pm</span></li>
-        <li>Tue–Fri <span>8am–2pm</span></li>
-        <li>Tue–Fri <span>8am–2pm</span></li>
-        <li>Tue–Fri <span>8am–2pm</span></li>
+    <div>
+      <div class="footer-heading">Hours</div>
+      <ul class="hours-list">
+        <li><span>Tue–Fri</span><span>8am–5pm</span></li>
+        <li><span>Sat</span><span>8am–3pm</span></li>
+        <li><span>Sun–Mon</span><span>Closed</span></li>
       </ul>
     </div>
 
-    <div class="footer-col social-col">
-      <h4>CONNECT</h4>
+    <div>
+      <div class="footer-heading">Connect</div>
       <div class="social-icons">
         <a href="#" aria-label="Facebook">f</a>
-        <a href="#" aria-label="Instagram">📷</a>
+        <a href="#" aria-label="Instagram">o</a>
         <a href="#" aria-label="YouTube">▶</a>
       </div>
     </div>
