@@ -1612,17 +1612,17 @@ color: #787A5B;
 
 
 /* Group 7 */
-
+.group-12 {
 position: absolute;
 width: 295px;
 height: 370px;
 left: 870px;
 top: 475px;
-
+}
 
 
 /* Rectangle 8 */
-
+.rectangle-8 {
 position: absolute;
 width: 295px;
 height: 185px;
@@ -1631,20 +1631,20 @@ top: 660px;
 
 background: #80B9EC;
 border-radius: 0px 0px 30px 30px;
-
+}
 
 /* Mask group */
-
+.mask-group {
 position: absolute;
 width: 295px;
 height: 185.17px;
 left: 870px;
 top: 475px;
-
+}
 
 
 /* Rectangle 9 */
-
+.rectangle-9 {
 position: absolute;
 width: 294.9px;
 height: 185.02px;
@@ -1654,21 +1654,21 @@ top: 475px;
 background: #D9D9D9;
 border-radius: 0px 0px 30px 30px;
 transform: matrix(-1, 0, 0, -1, 0, 0);
-
+}
 
 /* bread pudding 1 */
-
+.bread-pudding-1 {
 position: absolute;
 width: 327px;
 height: 434px;
 left: 848px;
 top: 287px;
 
-background: url(bread pudding);
-
+background: url(bread);
+}
 
 /* $5.00 */
-
+.product-price {
 position: absolute;
 width: 44px;
 height: 22px;
@@ -1682,11 +1682,11 @@ font-size: 16.5px;
 line-height: 20px;
 
 color: #787A5B;
-
+}
 
 
 /* Bread Pudding Classic, day old, comes with maple syrup. */
-
+.product-description {
 position: absolute;
 width: 202px;
 height: 96px;
@@ -1700,21 +1700,21 @@ font-size: 19.39px;
 line-height: 23px;
 
 color: #787A5B;
-
+}
 
 
 /* Group 8 */
-
+.group-8 {
 position: absolute;
 width: 295px;
 height: 370px;
 left: 213px;
 top: 866px;
-
+}
 
 
 /* Rectangle 8 */
-
+.rectangle-8 {
 position: absolute;
 width: 295px;
 height: 185px;
@@ -1723,20 +1723,20 @@ top: 1051px;
 
 background: #80B9EC;
 border-radius: 0px 0px 30px 30px;
-
+}
 
 /* Mask group */
-
+.mask-group {
 position: absolute;
 width: 295px;
 height: 185.17px;
 left: 213px;
 top: 866px;
-
+}
 
 
 /* Rectangle 9 */
-
+.rectangle-9 {
 position: absolute;
 width: 294.9px;
 height: 185.02px;
@@ -1746,21 +1746,21 @@ top: 866px;
 background: #D9D9D9;
 border-radius: 0px 0px 30px 30px;
 transform: matrix(-1, 0, 0, -1, 0, 0);
-
+}
 
 /* cheese cake 1 */
-
+.cheese-cake-1 {
 position: absolute;
 width: 326px;
 height: 379px;
 left: 200px;
 top: 713px;
 
-background: url(cheese cake);
-
+background: url(cheesecake);
+}
 
 /* $7.00 */
-
+.product-price {
 position: absolute;
 width: 44px;
 height: 22px;
@@ -1774,11 +1774,11 @@ font-size: 16.5px;
 line-height: 20px;
 
 color: #787A5B;
-
+}
 
 
 /* Cheesecake Sweet, smooth, dense, and comes with fruit of your chose. */
-
+.product-description {
 position: absolute;
 width: 202px;
 height: 96px;
@@ -1792,21 +1792,21 @@ font-size: 19.39px;
 line-height: 23px;
 
 color: #787A5B;
-
+}
 
 
 /* Group 9 */
-
+.group-9 {
 position: absolute;
 width: 295px;
 height: 370px;
 left: 541px;
 top: 866px;
-
+}
 
 
 /* Rectangle 8 */
-
+.rectangle-8 {
 position: absolute;
 width: 295px;
 height: 185px;
@@ -1815,20 +1815,20 @@ top: 1051px;
 
 background: #80B9EC;
 border-radius: 0px 0px 30px 30px;
-
+}
 
 /* Mask group */
-
+.mask-group {
 position: absolute;
 width: 295px;
 height: 185.17px;
 left: 541px;
 top: 866px;
-
+}
 
 
 /* Rectangle 9 */
-
+.rectangle-9 {
 position: absolute;
 width: 294.9px;
 height: 185.02px;
@@ -1838,21 +1838,21 @@ top: 866px;
 background: #D9D9D9;
 border-radius: 0px 0px 30px 30px;
 transform: matrix(-1, 0, 0, -1, 0, 0);
+}
 
-
-/* choclate cake 1 */
-
+/* chocolate cake 1 */
+.chocolate-cake-1 {
 position: absolute;
 width: 298px;
 height: 446px;
 left: 541px;
 top: 738px;
 
-background: url(choclate cake);
-
+background: url(chocolatecake);
+}
 
 /* $7.00 */
-
+.product-price {
 position: absolute;
 width: 44px;
 height: 22px;
@@ -1866,11 +1866,11 @@ font-size: 16.5px;
 line-height: 20px;
 
 color: #787A5B;
-
+}
 
 
 /* Chocolate Cake Deep, intense chocolate taste, and light or fluffy. */
-
+.product-description {
 position: absolute;
 width: 202px;
 height: 96px;
@@ -1884,21 +1884,21 @@ font-size: 19.39px;
 line-height: 23px;
 
 color: #787A5B;
-
+}
 
 
 /* Group 10 */
-
+.group-10 {
 position: absolute;
 width: 295px;
 height: 370px;
 left: 870px;
 top: 866px;
-
+}
 
 
 /* Rectangle 8 */
-
+.rectangle-8 {
 position: absolute;
 width: 295px;
 height: 185px;
@@ -1907,20 +1907,20 @@ top: 1051px;
 
 background: #80B9EC;
 border-radius: 0px 0px 30px 30px;
-
+}
 
 /* Mask group */
-
+.mask-group {
 position: absolute;
 width: 295px;
 height: 185.17px;
 left: 870px;
 top: 866px;
-
+}
 
 
 /* Rectangle 9 */
-
+.rectangle-9 {
 position: absolute;
 width: 294.9px;
 height: 185.02px;
@@ -1930,10 +1930,10 @@ top: 866px;
 background: #D9D9D9;
 border-radius: 0px 0px 30px 30px;
 transform: matrix(-1, 0, 0, -1, 0, 0);
-
+}
 
 /* eiw6o26f0kc4qxio8lau 1 */
-
+.eiw6o26f0kc4qxio8lau-1 {
 position: absolute;
 width: 363px;
 height: 240px;
@@ -1941,10 +1941,10 @@ left: 848px;
 top: 845px;
 
 background: url(eiw6o26f0kc4qxio8lau);
-
+}
 
 /* $7.00 */
-
+.product-price {
 position: absolute;
 width: 44px;
 height: 22px;
@@ -1958,11 +1958,11 @@ font-size: 16.5px;
 line-height: 20px;
 
 color: #787A5B;
-
+}
 
 
 /* Concha pillowy and spongy, airy, and fresh from Mexico. */
-
+.product-description {
 position: absolute;
 width: 202px;
 height: 96px;
@@ -1976,11 +1976,11 @@ font-size: 19.39px;
 line-height: 23px;
 
 color: #787A5B;
-
+}
 
 
 /* Our Dessert Menu */
-
+.our-dessert-menu {
 position: absolute;
 width: 548.69px;
 height: 72px;
@@ -1996,11 +1996,11 @@ line-height: 71px;
 text-align: center;
 
 color: #787A5B;
-
+}
 
 
 /* Bakery Hours */
-
+.bakery-hours {
 position: absolute;
 width: 305.25px;
 height: 37px;
@@ -2015,12 +2015,11 @@ line-height: 42px;
 text-align: center;
 
 color: #787A5B;
+}
 
-
-
-/* Frame 3 */
 
 /* Auto layout */
+.auto-layout {
 display: flex;
 flex-direction: row;
 align-items: center;
@@ -2031,23 +2030,24 @@ width: 765px;
 height: 91px;
 left: 324px;
 top: 1376px;
-
+}
 
 
 /* Group 11 */
-
+.group-11 {
 width: 255px;
 height: 91px;
-
+}
 
 /* Inside auto layout */
+.inside-auto-layout {
 flex: none;
 order: 0;
 flex-grow: 0;
-
+}
 
 /* Rectangle 12 */
-
+.rectangle-12 {
 box-sizing: border-box;
 
 position: absolute;
@@ -2058,10 +2058,10 @@ top: 0px;
 
 background: #60822B;
 border: 2px solid #000000;
-
+}
 
 /* Rectangle 13 */
-
+.rectangle-13 {
 box-sizing: border-box;
 
 position: absolute;
@@ -2072,10 +2072,10 @@ top: 29px;
 
 background: #FFFFFF;
 border: 2px solid #000000;
-
+}
 
 /* Rectangle 14 */
-
+.rectangle-14 {
 box-sizing: border-box;
 
 position: absolute;
@@ -2086,10 +2086,10 @@ top: 59px;
 
 background: #FFFFFF;
 border: 2px solid #000000;
-
+}
 
 /* Friday */
-
+.auto-layout .group-11 .rectangle-12 .rectangle-13 .rectangle-14 .friday {
 position: absolute;
 width: 204px;
 height: 17px;
@@ -2104,11 +2104,11 @@ line-height: 14px;
 text-align: center;
 
 color: #000000;
-
+}
 
 
 /* Tuesday */
-
+.auto-layout .group-11 .rectangle-12 .rectangle-13 .rectangle-14 .tuesday {
 position: absolute;
 width: 204px;
 height: 17px;
@@ -2123,11 +2123,11 @@ line-height: 14px;
 text-align: center;
 
 color: #000000;
-
+}
 
 
 /* Days */
-
+.auto-layout .group-11 .rectangle-12 .rectangle-13 .rectangle-14 .days {
 position: absolute;
 width: 38px;
 height: 15px;
@@ -2143,23 +2143,24 @@ line-height: 14px;
 text-align: center;
 
 color: #FFFFFF;
-
+}
 
 
 /* Group 12 */
-
+.group-12 {
 width: 255px;
 height: 91px;
-
+}
 
 /* Inside auto layout */
+.inside-auto-layout {
 flex: none;
 order: 1;
 flex-grow: 0;
-
+}
 
 /* Rectangle 12 */
-
+.rectangle-12 {
 box-sizing: border-box;
 
 position: absolute;
@@ -2170,10 +2171,10 @@ top: 0px;
 
 background: #60822B;
 border: 2px solid #000000;
-
+}
 
 /* Rectangle 13 */
-
+.rectangle-13 {
 box-sizing: border-box;
 
 position: absolute;
@@ -2184,10 +2185,10 @@ top: 29px;
 
 background: #FFFFFF;
 border: 2px solid #000000;
-
+}
 
 /* Rectangle 14 */
-
+.rectangle-14 {
 box-sizing: border-box;
 
 position: absolute;
@@ -2198,10 +2199,10 @@ top: 59px;
 
 background: #FFFFFF;
 border: 2px solid #000000;
-
+}
 
 /* 8am-2pm */
-
+.time-slot {
 position: absolute;
 width: 160px;
 height: 15px;
@@ -2217,11 +2218,11 @@ line-height: 14px;
 text-align: center;
 
 color: #000000;
-
+}
 
 
 /* 8am-2pm */
-
+.time-slot {
 position: absolute;
 width: 160px;
 height: 15px;
@@ -2237,11 +2238,11 @@ line-height: 14px;
 text-align: center;
 
 color: #000000;
-
+}
 
 
 /* Hours */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .hours {
 position: absolute;
 width: 45px;
 height: 15px;
@@ -2257,23 +2258,24 @@ line-height: 14px;
 text-align: center;
 
 color: #FFFFFF;
-
+}
 
 
 /* Group 13 */
-
+.group-13 {
 width: 255px;
 height: 91px;
-
+}
 
 /* Inside auto layout */
+.inside-auto-layout {
 flex: none;
 order: 2;
 flex-grow: 0;
-
+}
 
 /* Rectangle 12 */
-
+.rectangle-12 {
 box-sizing: border-box;
 
 position: absolute;
@@ -2284,10 +2286,10 @@ top: 0px;
 
 background: #60822B;
 border: 2px solid #000000;
-
+}
 
 /* Rectangle 13 */
-
+.auto-layout .group-13 .rectangle-12 .rectangle-13 {
 box-sizing: border-box;
 
 position: absolute;
@@ -2298,10 +2300,10 @@ top: 29px;
 
 background: #FFFFFF;
 border: 2px solid #000000;
-
+}
 
 /* Rectangle 14 */
-
+.auto-layout .group-13 .rectangle-12 .rectangle-13 .rectangle-14 {
 box-sizing: border-box;
 
 position: absolute;
@@ -2312,10 +2314,10 @@ top: 59px;
 
 background: #FFFFFF;
 border: 2px solid #000000;
-
+}
 
 /* Fresh Loaves */
-
+.auto-layout .group-13 .rectangle-12 .rectangle-13 .rectangle-14 .fresh-loaves {
 position: absolute;
 width: 131px;
 height: 15px;
@@ -2331,11 +2333,11 @@ line-height: 14px;
 text-align: center;
 
 color: #000000;
-
+}
 
 
 /* Sweet Special */
-
+.auto-layout .group-13 .rectangle-12 .rectangle-13 .rectangle-14 .sweet-special {
 position: absolute;
 width: 124px;
 height: 15px;
@@ -2351,11 +2353,11 @@ line-height: 14px;
 text-align: center;
 
 color: #000000;
-
+}
 
 
 /* Special */
-
+.auto-layout .group-13 .rectangle-12 .rectangle-13 .rectangle-14 .special {
 position: absolute;
 width: 58px;
 height: 15px;
@@ -2371,21 +2373,21 @@ line-height: 14px;
 text-align: center;
 
 color: #FFFFFF;
-
+}
 
 
 /* NAVIGATION */
-
+.navigation {
 position: absolute;
 width: 1281px;
 height: 143px;
 left: 59px;
 top: 68px;
-
+}
 
 
 /* navBgd */
-
+.navBgd {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -2393,10 +2395,10 @@ top: 0%;
 bottom: 0%;
 
 background: #7FC0FA;
-
+}
 
 /* navBgd */
-
+.navBgd {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -2404,20 +2406,20 @@ top: 0%;
 bottom: 0%;
 
 background: #7FC0FA;
-
+}
 
 /* LOGO */
-
+.logo {
 position: absolute;
 left: 3.04%;
 right: 65.03%;
 top: 2.8%;
 bottom: -0.7%;
-
+}
 
 
 /* HEARTH & CRUST */
-
+.hearth-crust {
 position: absolute;
 left: 29.1%;
 right: 0%;
@@ -2431,11 +2433,11 @@ font-size: 32px;
 line-height: 38px;
 
 color: #38392F;
-
+}
 
 
 /* BUTTER BREAD.CO */
-
+.butter-bread {
 position: absolute;
 left: 29.34%;
 right: 20.05%;
@@ -2449,11 +2451,11 @@ font-size: 20px;
 line-height: 24px;
 
 color: #71744E;
-
+}
 
 
 /* Vector 1 */
-
+.vector-1 {
 position: absolute;
 left: 0%;
 right: 73.11%;
@@ -2461,20 +2463,20 @@ top: 0%;
 bottom: 0%;
 
 border: 5px solid #565741;
-
+}
 
 /* Contact */
-
+.contact {
 position: absolute;
 left: 78.68%;
 right: 16.25%;
 top: 5.45%;
 bottom: 93.08%;
-
+}
 
 
 /* Contact */
-
+.contact {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -2488,21 +2490,21 @@ font-size: 20px;
 line-height: 24px;
 
 color: #787A5B;
-
+}
 
 
 /* Menu */
-
+.menu {
 position: absolute;
 width: 54px;
 height: 27px;
 left: 999px;
 top: 104px;
-
+}
 
 
 /* Menu */
-
+.menu {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -2516,21 +2518,21 @@ font-size: 20px;
 line-height: 24px;
 
 color: #787A5B;
-
+}
 
 
 /* Home */
-
+.home {
 position: absolute;
 left: 60.35%;
 right: 35.76%;
 top: 5.45%;
 bottom: 92.92%;
-
+}
 
 
 /* Home */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .home {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -2544,11 +2546,11 @@ font-size: 20px;
 line-height: 24px;
 
 color: #787A5B;
-
+}
 
 
 /* Line 9 */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .line-9 {
 position: absolute;
 left: 69.31%;
 right: 26.81%;
@@ -2556,29 +2558,29 @@ top: 7.45%;
 bottom: 92.55%;
 
 border: 8px solid #787A5B;
-
+}
 
 /* Home */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .home {
 position: relative;
 width: 1440px;
 height: 2504px;
 
 background: #F0FA73;
-
+}
 
 /* Footer */
-
+.footer {
 position: absolute;
 width: 1062px;
 height: 245px;
 left: 179px;
 top: 2213px;
-
+}
 
 
 /* footerBgd */
-
+.footerBgd {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -2587,20 +2589,20 @@ bottom: 0%;
 
 background: #787A5B;
 border-radius: 23px;
-
+}
 
 /* LOGO */
-
+.logo {
 position: absolute;
 left: 8.19%;
 right: 66.95%;
 top: 22.86%;
 bottom: 44.9%;
-
+}
 
 
 /* HEARTH & CRUST */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .hearth-crust {
 position: absolute;
 left: 29.1%;
 right: 0%;
@@ -2614,11 +2616,11 @@ font-size: 21.6602px;
 line-height: 26px;
 
 color: #F5F5F5;
-
+}
 
 
 /* BUTTER BREAD.CO */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .butter-bread {
 position: absolute;
 left: 29.34%;
 right: 20.05%;
@@ -2632,11 +2634,11 @@ font-size: 13.5376px;
 line-height: 16px;
 
 color: #F5F5F5;
-
+}
 
 
 /* Vector 1 */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .vector-1 {
 position: absolute;
 left: 0%;
 right: 73.11%;
@@ -2644,10 +2646,10 @@ top: 0%;
 bottom: 0%;
 
 border: 3.3844px solid #F5F5F5;
-
+}
 
 /* CONNECT */
-
+.connect {
 position: absolute;
 left: 79.19%;
 right: 12.15%;
@@ -2661,11 +2663,11 @@ font-size: 14.0426px;
 line-height: 27px;
 
 color: #FFFFFF;
-
+}
 
 
 /* HOURS */
-
+.hours {
 position: absolute;
 left: 48.87%;
 right: 45.39%;
@@ -2679,11 +2681,11 @@ font-size: 14.0426px;
 line-height: 27px;
 
 color: #FFFFFF;
-
+}
 
 
 /* Tue-Fri 8am-2pm */
-
+.time-slot-top {
 position: absolute;
 left: 48.87%;
 right: 35.59%;
@@ -2698,11 +2700,11 @@ line-height: 17px;
 /* identical to box height */
 
 color: #FFFFFF;
-
+}
 
 
 /* Tue-Fri 8am-2pm */
-
+.time-slot-middle {
 position: absolute;
 left: 48.87%;
 right: 35.59%;
@@ -2717,11 +2719,11 @@ line-height: 17px;
 /* identical to box height */
 
 color: #FFFFFF;
-
+}
 
 
 /* Tue-Fri 8am-2pm */
-
+.time-slot-bottom {
 position: absolute;
 left: 48.87%;
 right: 35.59%;
@@ -2735,11 +2737,11 @@ font-size: 14.0426px;
 line-height: 17px;
 
 color: #FFFFFF;
-
+}
 
 
 /* Tue-Fri 8am-2pm */
-
+.time-slot-last {
 position: absolute;
 left: 48.87%;
 right: 35.59%;
@@ -2753,11 +2755,11 @@ font-size: 14.0426px;
 line-height: 17px;
 
 color: #FFFFFF;
-
+}
 
 
 /* Line 2 */
-
+.line-2 {
 position: absolute;
 left: 44.26%;
 right: 40.21%;
@@ -2766,10 +2768,10 @@ bottom: 84.49%;
 
 border: 2px solid #F5F5F5;
 transform: rotate(90deg);
-
+}
 
 /* Line 3 */
-
+.line-3 {
 position: absolute;
 left: 75.71%;
 right: 8.76%;
@@ -2778,10 +2780,10 @@ bottom: 83.67%;
 
 border: 2px solid #F5F5F5;
 transform: rotate(90deg);
-
+}
 
 /* ant-design:facebook-filled */
-
+.facebook-filled {
 position: absolute;
 height: 40px;
 left: 79.19%;
@@ -2789,10 +2791,10 @@ right: 17.04%;
 top: 87px;
 
 background: #F5F5F5;
-
+}
 
 /* Vector */
-
+.vector {
 position: absolute;
 left: 10.94%;
 right: 10.94%;
@@ -2800,10 +2802,10 @@ top: 10.94%;
 bottom: 10.94%;
 
 background: #000000;
-
+}
 
 /* akar-icons:instagram-fill */
-
+.instagram-fill {
 position: absolute;
 height: 36px;
 left: 85.22%;
@@ -2811,10 +2813,10 @@ right: 11.39%;
 top: 89px;
 
 background: #F5F5F5;
-
+}
 
 /* Vector */
-
+.vector {
 position: absolute;
 left: 4.17%;
 right: 4.17%;
@@ -2822,10 +2824,10 @@ top: 4.17%;
 bottom: 4.17%;
 
 background: #000000;
-
+}
 
 /* bi:youtube */
-
+.youtube-icon {
 position: absolute;
 height: 37px;
 left: 91.34%;
@@ -2833,10 +2835,10 @@ right: 5.18%;
 top: 90px;
 
 background: #F5F5F5;
-
+}
 
 /* Vector */
-
+.vector {
 position: absolute;
 left: 0%;
 right: 0.01%;
@@ -2844,10 +2846,10 @@ top: 12.49%;
 bottom: 17.26%;
 
 background: #000000;
-
+}
 
 /* Rectangle 11 */
-
+.rectangle-11 {
 position: absolute;
 width: 1276px;
 height: 1358px;
@@ -2855,20 +2857,20 @@ left: 84px;
 top: 837px;
 
 background: #8DC6F9;
-
+}
 
 /* Mask group */
-
+.mask-group {
 position: absolute;
 width: 1281px;
 height: 651.01px;
 left: 79px;
 top: 188.49px;
-
+}
 
 
 /* Rectangle 1 */
-
+.rectangle-1 {
 position: absolute;
 width: 1281px;
 height: 651.01px;
@@ -2876,10 +2878,10 @@ left: 79px;
 top: 188.49px;
 
 background: #D9D9D9;
-
+}
 
 /* IMG_4692 1 */
-
+.img-4692-1 {
 position: absolute;
 width: 1471.85px;
 height: 825.87px;
@@ -2887,10 +2889,10 @@ left: 78.43px;
 top: 60.32px;
 
 background: url(IMG_4692.jpg);
-
+}
 
 /* Rectangle */
-
+.rectangle {
 position: absolute;
 width: 526px;
 height: 649px;
@@ -2899,10 +2901,10 @@ top: 188px;
 
 background: #F5F5F5;
 filter: blur(72.5px);
-
+}
 
 /* Fresh types of Breads, Baked Daily. */
-
+.fresh-types-of-breads {
 position: absolute;
 width: 412px;
 height: 301px;
@@ -2916,11 +2918,11 @@ font-size: 60.044px;
 line-height: 72px;
 
 color: #000000;
-
+}
 
 
 /* Frame 1 */
-
+.frame-1 {
 /* Auto layout */
 display: flex;
 flex-direction: row;
@@ -2937,10 +2939,10 @@ top: 684px;
 
 background: #5AA163;
 border-radius: 15px;
-
+}
 
 /* VIEW OUR MENU */
-
+.view-our-menu {
 width: 599px;
 height: 29px;
 
@@ -2953,17 +2955,19 @@ line-height: 29px;
 text-align: center;
 
 color: #F5F5F5;
-
+}
 
 /* Inside auto layout */
+.auto-layout .frame-1 .view-our-menu {
 flex: none;
 order: 0;
 flex-grow: 0;
-
+}
 
 /* Frame 2 */
 
 /* Auto layout */
+.auto-layout .frame-2 {
 display: flex;
 flex-direction: row;
 justify-content: center;
@@ -2979,10 +2983,10 @@ top: 1918px;
 
 background: #5AA163;
 border-radius: 15px;
-
+}
 
 /* VIEW MENU */
-
+.auto-layout .frame-2 .view-menu {
 width: 599px;
 height: 29px;
 
@@ -2995,16 +2999,17 @@ line-height: 29px;
 text-align: center;
 
 color: #F5F5F5;
-
+}
 
 /* Inside auto layout */
+.auto-layout .frame-2 .view-menu {
 flex: none;
 order: 0;
 flex-grow: 0;
-
+}
 
 /* images 5 */
-
+.images-5 {
 position: absolute;
 width: 818px;
 height: 546px;
@@ -3012,20 +3017,20 @@ left: 102px;
 top: 1508px;
 
 background: url(images.jpg);
-
+}
 
 /* Group 1 */
-
+.group-1 {
 position: absolute;
 width: 294.76px;
 height: 370.05px;
 left: 108px;
 top: 1051px;
-
+}
 
 
 /* Mask group */
-
+.mask-group {
 position: absolute;
 width: 294px;
 height: 185px;
@@ -3033,10 +3038,10 @@ left: 108.1px;
 top: 1051px;
 
 box-shadow: inset 0px -2px 4px rgba(0, 0, 0, 0.25);
-
+}
 
 /* Rectangle 6 */
-
+.rectangle-6 {
 position: absolute;
 width: 294px;
 height: 185px;
@@ -3045,10 +3050,10 @@ top: 1051px;
 
 background: #D9D9D9;
 border-radius: 30px 30px 0px 0px;
-
+}
 
 /* Sliced-Garlic-Bread-Web-21 1 */
-
+.sliced-garlic-bread-web-21-1 {
 position: absolute;
 width: 294px;
 height: 441px;
@@ -3056,10 +3061,10 @@ left: 108.1px;
 top: 1003px;
 
 background: url(Sliced-Garlic-Bread-Web-21);
-
+}
 
 /* Rectangle 7 */
-
+.rectangle-7 {
 position: absolute;
 width: 294px;
 height: 185px;
@@ -3069,10 +3074,10 @@ top: 1234.84px;
 background: #80B9EC;
 border-radius: 30px 30px 0px 0px;
 transform: rotate(179.76deg);
-
+}
 
 /* Garlic Bread */
-
+.garlic-bread {
 position: absolute;
 width: 112px;
 height: 23px;
@@ -3086,11 +3091,11 @@ font-size: 19.3939px;
 line-height: 23px;
 
 color: #787A5B;
-
+}
 
 
 /* Popular appetizer, crusty, and butter soaked */
-
+.popular-appetizer-crusty-and-butter-soaked {
 position: absolute;
 width: 154px;
 height: 28px;
@@ -3104,11 +3109,11 @@ font-size: 12px;
 line-height: 14px;
 
 color: #5F5F5F;
-
+}
 
 
 /* $5.00 */
-
+.product-price {
 position: absolute;
 width: 39px;
 height: 18.87px;
@@ -3120,34 +3125,36 @@ font-style: normal;
 font-weight: 700;
 font-size: 15.0968px;
 line-height: 18px;
+}
+
 /* identical to box height */
-
+.auto-layout .group-1 .mask-group .rectangle-6 .sliced-garlic-bread-web-21-1 .rectangle-7 .garlic-bread .popular-appetizer-crusty-and-butter-soaked .product-price {
 color: #787A5B;
-
+}
 
 
 /* Group 2 */
-
+.group-2 {
 position: absolute;
 width: 295px;
 height: 370px;
 left: 410px;
 top: 1051px;
-
+}
 
 
 /* Group 3 */
-
+.auto-layout .group-2 {
 position: absolute;
 width: 295px;
 height: 370px;
 left: 410px;
 top: 1051px;
-
+}
 
 
 /* Rectangle 8 */
-
+.rectangle-8 {
 position: absolute;
 width: 295px;
 height: 185px;
@@ -3156,20 +3163,20 @@ top: 1236px;
 
 background: #80B9EC;
 border-radius: 0px 0px 30px 30px;
-
+}
 
 /* Mask group */
-
+.mask-group {
 position: absolute;
 width: 295px;
 height: 185.17px;
 left: 410px;
 top: 1051px;
-
+}
 
 
 /* Rectangle 9 */
-
+.rectangle-9 {
 position: absolute;
 width: 294.9px;
 height: 185.02px;
@@ -3179,20 +3186,20 @@ top: 1051px;
 background: #D9D9D9;
 border-radius: 0px 0px 30px 30px;
 transform: matrix(-1, 0, 0, -1, 0, 0);
-
+}
 
 /* sliced-french-bread 2 */
-
+.sliced-french-bread-2 {
 position: absolute;
 width: 294px;
 height: 425px;
 left: 410px;
 top: 1043px;
-
+}
 
 
 /* sliced-french-bread 1 */
-
+.sliced-french-bread-1 {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -3200,10 +3207,10 @@ top: 0%;
 bottom: 0%;
 
 background: url(sliced-french-bread);
-
+}
 
 /* French Bread Crisp crust, airy, and simple ingredient profile */
-
+.french-bread-crisp-crust-airy-and-simple-ingredient-profile {
 position: absolute;
 width: 161px;
 height: 78px;
@@ -3217,11 +3224,11 @@ font-size: 19.3939px;
 line-height: 23px;
 
 color: #787A5B;
-
+}
 
 
 /* $6.00 */
-
+.product-price {
 position: absolute;
 width: 45px;
 height: 19.09px;
@@ -3233,24 +3240,25 @@ font-style: normal;
 font-weight: 700;
 font-size: 16.3636px;
 line-height: 20px;
+}
 /* identical to box height */
-
+.about-our-bakery-texas-which-highlights-using-all-natural-locally-grown-and-produced-ingredients-for-sweet-cakes-fluffy-breads-and-delicious-desserts {
 color: #787A5B;
-
+}
 
 
 /* Group 3 */
-
+.group-3 {
 position: absolute;
 width: 295px;
 height: 370px;
 left: 715px;
 top: 1051px;
-
+}
 
 
 /* Rectangle 8 */
-
+.rectangle-8 {
 position: absolute;
 width: 295px;
 height: 185px;
@@ -3259,10 +3267,10 @@ top: 1236px;
 
 background: #80B9EC;
 border-radius: 0px 0px 30px 30px;
-
+}
 
 /* $7.00 */
-
+.product-price {
 position: absolute;
 width: 48px;
 height: 23.27px;
@@ -3276,11 +3284,11 @@ font-size: 17.4545px;
 line-height: 21px;
 
 color: #787A5B;
-
+}
 
 
 /* Banana Bread Moist, sweet, cake-like, made with ripe mashed bananas. */
-
+.banana-bread-moist-sweet-cake-like-made-with-ripe-mashed-bananas {
 position: absolute;
 width: 153px;
 height: 80px;
@@ -3294,21 +3302,21 @@ font-size: 17.6px;
 line-height: 21px;
 
 color: #787A5B;
-
+}
 
 
 /* Mask group */
-
+.mask-group {
 position: absolute;
 width: 295px;
 height: 185.17px;
 left: 715px;
 top: 1051px;
-
+}
 
 
 /* Rectangle 9 */
-
+.rectangle-9 {
 position: absolute;
 width: 294.9px;
 height: 185.02px;
@@ -3318,20 +3326,21 @@ top: 1051px;
 background: #D9D9D9;
 border-radius: 0px 0px 30px 30px;
 transform: matrix(-1, 0, 0, -1, 0, 0);
-
+}
 
 /* images 4 */
-
+.about-our-bakery-texas-which-highlights-using-all-natural-locally-grown-and-produced-ingredients-for-sweet-cakes-fluffy-breads-and-delicious-desserts {
 position: absolute;
 width: 293px;
 height: 293px;
 left: 716px;
 top: 1040px;
+}
 
 
 
 /* images 2 */
-
+.about-our-bakery-texas-which-highlights-using-all-natural-locally-grown-and-produced-ingredients-for-sweet-cakes-fluffy-breads-and-delicious-desserts {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -3339,30 +3348,30 @@ top: 0%;
 bottom: 0%;
 
 background: url(images);
-
+}
 
 /* Group 4 */
-
+.group-4 {
 position: absolute;
 width: 295px;
 height: 370px;
 left: 1024px;
 top: 1051px;
-
+}
 
 
 /* Mask group */
-
+.about-our-bakery-texas-which-highlights-using-all-natural-locally-grown-and-produced-ingredients-for-sweet-cakes-fluffy-breads-and-delicious-desserts {
 position: absolute;
 width: 295px;
 height: 185.17px;
 left: 1024px;
 top: 1051px;
-
+}
 
 
 /* Rectangle 9 */
-
+.about-our-bakery-texas-which-highlights-using-all-natural-locally-grown-and-produced-ingredients-for-sweet-cakes-fluffy-breads-and-delicious-desserts {
 position: absolute;
 width: 294.9px;
 height: 185.02px;
@@ -3372,20 +3381,20 @@ top: 1051px;
 background: #D9D9D9;
 border-radius: 0px 0px 30px 30px;
 transform: matrix(-1, 0, 0, -1, 0, 0);
-
+}
 
 /* images 4 */
-
+.about-our-bakery-texas-which-highlights-using-all-natural-locally-grown-and-produced-ingredients-for-sweet-cakes-fluffy-breads-and-delicious-desserts {
 position: absolute;
 width: 294px;
 height: 441px;
 left: 1025px;
 top: 917px;
-
+}
 
 
 /* images 3 */
-
+.about-our-bakery-texas-which-highlights-using-all-natural-locally-grown-and-produced-ingredients-for-sweet-cakes-fluffy-breads-and-delicious-desserts {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -3393,10 +3402,10 @@ top: 0%;
 bottom: 0%;
 
 background: url(images);
-
+}
 
 /* Rectangle 8 */
-
+.about-our-bakery-texas-which-highlights-using-all-natural-locally-grown-and-produced-ingredients-for-sweet-cakes-fluffy-breads-and-delicious-desserts {
 position: absolute;
 width: 295px;
 height: 185px;
@@ -3405,10 +3414,10 @@ top: 1236px;
 
 background: #80B9EC;
 border-radius: 0px 0px 30px 30px;
-
+}
 
 /* $8.00 */
-
+.about-our-bakery-texas-which-highlights-using-all-natural-locally-grown-and-produced-ingredients-for-sweet-cakes-fluffy-breads-and-delicious-desserts {
 position: absolute;
 width: 38px;
 height: 18.39px;
@@ -3422,11 +3431,11 @@ font-size: 14.7097px;
 line-height: 18px;
 
 color: #787A5B;
-
+}
 
 
 /* Pumpkin Bread Moist, sweet, made with pumpkin, and autumn spices */
-
+.about-our-bakery-texas-which-highlights-using-all-natural-locally-grown-and-produced-ingredients-for-sweet-cakes-fluffy-breads-and-delicious-desserts {
 position: absolute;
 width: 148px;
 height: 85px;
@@ -3440,11 +3449,11 @@ font-size: 17.4545px;
 line-height: 21px;
 
 color: #787A5B;
-
+}
 
 
 /* About Our Bakery Texas, which highlights using all-natural, locally grown and produced ingredients for sweet cakes, fluffy breads, and delicious desserts. */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .about-our-bakery-texas-which-highlights-using-all-natural-locally-grown-and-produced-ingredients-for-sweet-cakes-fluffy-breads-and-delicious-desserts {
 position: absolute;
 width: 426px;
 height: 209px;
@@ -3458,21 +3467,21 @@ font-size: 37.1556px;
 line-height: 45px;
 
 color: #787A5B;
-
+}
 
 
 /* NAVIGATION */
-
+.navigation {
 position: absolute;
 width: 1281px;
 height: 143px;
 left: 79px;
 top: 46px;
-
+}
 
 
 /* navBgd */
-
+.navBgd {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -3480,31 +3489,41 @@ top: 0%;
 bottom: 0%;
 
 background: #7FC0FA;
-
-
-/* navBgd */
-
-position: absolute;
-left: 0%;
-right: 0%;
-top: 0%;
-bottom: 0%;
-
-background: #7FC0FA;
-
+}
 
 /* LOGO */
-
+.logo {
 position: absolute;
 left: 3.04%;
 right: 65.03%;
 top: 2.8%;
 bottom: -0.7%;
+}
 
+
+/* navBgd */
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .navBgd {
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #7FC0FA;
+}
+
+/* LOGO */
+.logo {
+position: absolute;
+left: 3.04%;
+right: 65.03%;
+top: 2.8%;
+bottom: -0.7%;
+}
 
 
 /* HEARTH & CRUST */
-
+.hearth-crust {
 position: absolute;
 left: 29.1%;
 right: 0%;
@@ -3518,11 +3537,11 @@ font-size: 32px;
 line-height: 38px;
 
 color: #38392F;
-
+}
 
 
 /* BUTTER BREAD.CO */
-
+.butter-bread {
 position: absolute;
 left: 29.34%;
 right: 20.05%;
@@ -3536,11 +3555,11 @@ font-size: 20px;
 line-height: 24px;
 
 color: #71744E;
-
+}
 
 
 /* Vector 1 */
-
+.vector-1 {
 position: absolute;
 left: 0%;
 right: 73.11%;
@@ -3548,20 +3567,20 @@ top: 0%;
 bottom: 0%;
 
 border: 5px solid #565741;
-
+}
 
 /* Contact */
-
+.contact {
 position: absolute;
 left: 81.46%;
 right: 13.47%;
 top: 4.15%;
 bottom: 94.73%;
-
+}
 
 
 /* Contact */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .contact {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -3575,21 +3594,21 @@ font-size: 20px;
 line-height: 24px;
 
 color: #787A5B;
-
+}
 
 
 /* Menu */
-
+.menu {
 position: absolute;
 width: 54px;
 height: 27px;
 left: 1051px;
 top: 105px;
-
+}
 
 
 /* Menu */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .menu {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -3603,21 +3622,21 @@ font-size: 20px;
 line-height: 24px;
 
 color: #787A5B;
-
+}
 
 
 /* Home */
-
+.home {
 position: absolute;
 left: 63.68%;
 right: 32.43%;
 top: 4.15%;
 bottom: 94.61%;
-
+}
 
 
 /* Home */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .home {
 position: absolute;
 left: 0%;
 right: 0%;
@@ -3631,11 +3650,11 @@ font-size: 20px;
 line-height: 24px;
 
 color: #787A5B;
-
+}
 
 
 /* Line 8 */
-
+.auto-layout .group-12 .rectangle-12 .rectangle-13 .rectangle-14 .line-8 {
 position: absolute;
 left: 63.68%;
 right: 32.43%;
@@ -3643,3 +3662,4 @@ top: 5.67%;
 bottom: 94.33%;
 
 border: 8px solid #787A5B;
+}
