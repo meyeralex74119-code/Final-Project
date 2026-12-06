@@ -89,7 +89,7 @@
       padding: 10px 16px;
       border-radius: 16px;
       background: var(--green);
-      color: #111;
+      color: hwb(0 100% 0%);
       font-size: clamp(16px, 1.67vw, 24px);
       font-weight: 700;
       text-align: center;
