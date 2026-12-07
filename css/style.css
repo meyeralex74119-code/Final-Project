@@ -64,7 +64,7 @@
       isolation: isolate;
       min-height: clamp(430px, 45.2vw, 651px);
       padding: clamp(55px, 6.65vw, 96px) 9%;
-      background: #ad6939 url("images/hero.jpg") center / cover no-repeat;
+      background: url("images/IMG_4692 1.jpg") center / cover no-repeat;
     }
 
     .hero::before {
