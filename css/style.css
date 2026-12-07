@@ -336,6 +336,66 @@
     .about p { margin: 0 0 28px; font-size: clamp(16px, 1.55vw, 22px); }
     .about .button { margin-top: auto; }
 
+    .message { margin-top: clamp(36px, 4.3vw, 62px); }
+    .message h2 {
+      color: #626449;
+      font-size: clamp(32px, 3.22vw, 46px);
+      text-align: center;
+    }
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      color: var(--wheat);
+    }
+    .divider::before, .divider::after {
+      content: "";
+      width: min(10%, 123px);
+      height: 2px;
+      background: currentColor;
+    }
+    .divider svg { width: 49px; height: 63px; }
+
+    form { width: 82.6%; margin-inline: auto; }
+    .field { display: grid; gap: 18px; }
+    .field label { font-size: clamp(22px, 2.22vw, 32px); font-weight: 700; }
+    .field-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      justify-content: space-between;
+      gap: 18%;
+    }
+    .field-row .field { max-width: 364px; }
+    .message-field { width: min(100%, 392px); margin: 58px auto 0; }
+    input, textarea {
+      width: 100%;
+      padding: 8px 12px;
+      border: 2px solid #737373;
+      border-radius: 10px;
+      background: transparent;
+      color: #111;
+      font: 700 clamp(18px, 2.22vw, 32px) "Inria Sans", sans-serif;
+    }
+    input { height: 50px; text-align: center; }
+    textarea { min-height: 220px; resize: vertical; }
+    ::placeholder { color: #535353; opacity: 1; }
+    button {
+      display: block;
+      width: min(100%, 321px);
+      min-height: 59px;
+      margin: 62px auto 0;
+      border: 0;
+      border-radius: 15px;
+      background: var(--green);
+      color: #101f13;
+      font: 700 24px "Inria Sans", sans-serif;
+      cursor: pointer;
+    }
+    button:hover { background: #72b679; }
+    #form-note { margin-top: 12px; text-align: center; }
+
+
     footer {
       display: grid;
       grid-template-columns: 1.4fr 1fr .8fr;
