@@ -122,7 +122,7 @@
       align-items: center;
       min-height: clamp(330px, 32.01vw, 461px);
       margin-top: clamp(20px, 3.13vw, 45px);
-      background: #a5794b url("bakery-hero.jpg") center 53% / cover no-repeat;
+      background: url("images/images 1.jpg") center 53% / cover no-repeat;
     }
 
     .hero::before {
@@ -388,7 +388,7 @@
       border: 0;
       border-radius: 15px;
       background: var(--green);
-      color: #101f13;
+      color: #fbfdfb;
       font: 700 24px "Inria Sans", sans-serif;
       cursor: pointer;
     }
