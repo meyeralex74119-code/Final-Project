@@ -3,50 +3,291 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hearth &amp; Crust | Butter Bread.Co Contact</title>
+  <title>Contact | Hearth &amp; Crust</title>
   <link rel="stylesheet" href="css/style.css">
+    <style>
+    
+    .message { margin-top: clamp(36px, 4.3vw, 62px); }
+    .message h2 {
+      color: #626449;
+      font-size: clamp(32px, 3.22vw, 46px);
+      text-align: center;
+    }
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      color: var(--wheat);
+    }
+    .divider::before, .divider::after {
+      content: "";
+      width: min(10%, 123px);
+      height: 2px;
+      background: currentColor;
+    }
+    .divider svg { width: 49px; height: 63px; }
+
+    form { width: 82.6%; margin-inline: auto; }
+    .field { display: grid; gap: 18px; }
+    .field label { font-size: clamp(22px, 2.22vw, 32px); font-weight: 700; }
+    .field-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      justify-content: space-between;
+      gap: 18%;
+    }
+    .field-row .field { max-width: 364px; }
+    .message-field { width: min(100%, 392px); margin: 58px auto 0; }
+    input, textarea {
+      width: 100%;
+      padding: 8px 12px;
+      border: 2px solid #737373;
+      border-radius: 10px;
+      background: transparent;
+      color: #111;
+      font: 700 clamp(18px, 2.22vw, 32px) "Inria Sans", sans-serif;
+    }
+    input { height: 50px; text-align: center; }
+    textarea { min-height: 220px; resize: vertical; }
+    ::placeholder { color: #535353; opacity: 1; }
+    button {
+      display: block;
+      width: min(100%, 321px);
+      min-height: 59px;
+      margin: 62px auto 0;
+      border: 0;
+      border-radius: 15px;
+      background: var(--green);
+      color: #101f13;
+      font: 700 24px "Inria Sans", sans-serif;
+      cursor: pointer;
+    }
+    button:hover { background: #72b679; }
+    #form-note { margin-top: 12px; text-align: center; }
+
+    footer {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr .8fr;
+      width: 83%;
+      min-height: 245px;
+      margin: 26px auto 0;
+      padding: 38px 3.5%;
+      border-radius: 23px;
+      background: var(--olive);
+      color: #fff;
+    }
+    footer > div { padding: 16px clamp(14px, 2.6vw, 38px); }
+    footer > div + div { border-left: 2px solid #f5f5f5; }
+    footer .brand, footer .brand svg, footer .brand-tag { color: #fff; }
+    footer .brand { gap: 10px; }
+    footer .brand svg { width: 71px; }
+    footer .brand-name { font-size: 22px; }
+    footer .brand-tag { font-size: 13px; }
+    footer h2 { margin-bottom: 16px; font: 700 16px "Inria Sans", sans-serif; }
+    .hours { max-width: 165px; font-size: 14px; }
+    .hours div { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+    .socials { display: flex; gap: 12px; }
+    .socials a {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 3px;
+      background: var(--cream);
+      color: #111;
+    }
+    .socials svg { width: 24px; height: 24px; }
+
+    @media (min-width: 1440px) {
+      .page { padding-inline: 79px; }
+    }
+    @media (max-width: 850px) {
+      footer { width: 100%; padding-inline: 12px; }
+    }
+    @media (max-width: 680px) {
+      .page { padding-inline: 16px; }
+      .topbar { padding: 12px; flex-wrap: wrap; justify-content: center; gap: 12px; }
+      nav { justify-content: center; width: 100%; padding-bottom: 8px; }
+      .hero-copy { margin-left: 20px; }
+      .cards { width: 90%; grid-template-columns: 1fr; gap: 14px; }
+      .card { min-height: 0; border-radius: 18px; }
+      .card h2 { margin: 12px 0; }
+      .card svg { width: 44px; height: 44px; }
+      form { width: 90%; }
+      .field-row { grid-template-columns: 1fr; gap: 24px; }
+      .field-row .field, .message-field { width: 100%; max-width: none; }
+      .message-field { margin-top: 24px; }
+      textarea { min-height: 150px; }
+      button { margin-top: 28px; }
+      footer { grid-template-columns: 1fr; padding: 16px 24px; }
+      footer > div { padding: 18px 0; }
+      footer > div + div { border-left: 0; border-top: 1px solid #f5f5f5; }
+    }
+  </style>
 </head>
 <body>
-  <div class="page" id="home">
-    <header class="header">
-      <a class="brand" href="home.html">
-        <img src="images/Vector 1 (3).png" alt="">
-        <span>HEARTH &amp; CRUST<small>BUTTER BREAD.CO</small></span>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"
+       xmlns="http://www.w3.org/2000/svg">
+    <symbol id="wheat" viewBox="-4 -4 118 148">
+      <path fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"
+        stroke-linecap="round"
+        d="M45.9 58.9C45.9 58.9 10.2 23.7 44.8 0
+           C44.8 0 81.7 24.6 52.3 53.4
+           C68.3 40.1 108.3 8.6 108.3 30.4
+           C108.3 57.7 45.9 58.9 45.9 58.9
+           L48.8 76.6V78.8
+           C48.8 78.8 84.9 37.8 103.3 57.3
+           C121.7 76.9 48.8 78.8 48.8 78.8L44.8 95.5
+           C44.8 95.5 94.4 61.5 108.3 95.5
+           C122.2 129.4 44.8 95.5 44.8 95.5
+           C23.1 110.2 -11.9 94.8 4.2 76.6
+           C20.2 58.3 44.8 95.5 44.8 95.5
+           L48.8 78.8V76.6
+           C48.8 76.6 -16.9 50.3 4.2 35.6
+           C25.3 20.8 48.8 76.6 48.8 76.6
+           L45.9 58.9Z M44.8 95.5L48.8 140"/>
+    </symbol>
+  </svg>
+
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <svg aria-hidden="true"><use href="#wheat"/></svg>
+        <span>
+          <span class="brand-name">HEARTH &amp; CRUST</span>
+          <span class="brand-tag">BUTTER BREAD.CO</span>
+        </span>
       </a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="home.html" aria-current="page">Home</a>
-        <a href="menu.html" aria-current="page">Menu</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
         <a href="contact.html" aria-current="page">Contact</a>
       </nav>
     </header>
 
-     <footer class="footer" id="contact">
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title">Come<br>visit our<br>bakery.</h1>
+          <p>We’d love to see you in person. Stop by and have some of our best baked goods.</p>
+        </div>
+      </section>
+
+      <section class="contact" aria-label="Bakery contact information">
+        <div class="cards">
+          <article class="card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+              <path d="M21 10c0 6-9 13-9 13S3 16 3 10a9 9 0 1 1 18 0Z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <h2>Location</h2>
+            <p>123 Flour Lane<br>Temple, TX, 789574</p>
+          </article>
+
+          <article class="card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M9 6l3 6v-4" stroke-linecap="round"/>
+            </svg>
+            <h2>Hours</h2>
+            <p>Tue–Fri 8:00am–3:00pm</p>
+          </article>
+
+          <article class="card">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.6" stroke-linejoin="round" aria-hidden="true">
+              <path d="M2 5h20v14H2zM2 5l10 8L22 5"/>
+            </svg>
+            <h2>Email/Phone</h2>
+            <p><a href="mailto:hello@sweetbreads.com">hello@sweetbreads.com</a><br>
+              <a href="tel:+13333333333">333-333-3333</a></p>
+          </article>
+        </div>
+
+        <section class="message" aria-labelledby="message-title">
+          <h2 id="message-title">Send Us a Message</h2>
+          <div class="divider" aria-hidden="true">
+            <svg><use href="#wheat"/></svg>
+          </div>
+          <form id="contact-form" method="post">
+            <div class="field-row">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" autocomplete="name" placeholder="Your Name" required>
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email"
+                       placeholder="Your Email" required>
+              </div>
+            </div>
+            <div class="field message-field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit">Send Message</button>
+            <p id="form-note" role="status" hidden></p>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <footer>
       <div>
-        <a class="brand" href="home.html">
-          <img src="images/Vector 1 (4).png" alt="">
-          <span>HEARTH &amp; CRUST<small>BUTTER BREAD.CO</small></span>
+        <a class="brand" href="index.html">
+          <svg aria-hidden="true"><use href="#wheat"/></svg>
+          <span>
+            <span class="brand-name">HEARTH &amp; CRUST</span>
+            <span class="brand-tag">BUTTER BREAD.CO</span>
+          </span>
         </a>
       </div>
       <div>
         <h2>HOURS</h2>
-        <div class="hours"><span>Tue–Fri</span><span>8am–2pm</span></div>
-
-        <div class="hours"><span>Tue–Fri</span><span>8am–2pm</span></div>
-
-        <div class="hours"><span>Tue–Fri</span><span>8am–2pm</span></div>
-  
-        <div class="hours"><span>Tue–Fri</span><span>8am–2pm</span></div>
+        <div class="hours">
+          <div><span>Tue-Fri</span><span>8am-2pm</span></div>
+          <div><span>Tue-Fri</span><span>8am-2pm</span></div>
+          <div><span>Tue-Fri</span><span>8am-2pm</span></div>
+          <div><span>Tue-Fri</span><span>8am-2pm</span></div>
+        </div>
       </div>
       <div>
         <h2>CONNECT</h2>
-        <!-- Replace these placeholders with links to your bakery profiles. -->
-        <div class="social">
-          <span aria-label="Facebook"><img src="images/Vector (2).jpg" alt=Facebook></span>
-          <span aria-label="Instagram"><img src="images/Vector.jpg" alt="Instagram"></span>
-          <span aria-label="YouTube"><img src="images/Vector (1).jpg" alt="YouTube"></span>
+        <div class="socials">
+          <a aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M3 2h18a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1h-5v-8h3l.5-3H16V9c0-1 .3-1.5 1.6-1.5h2V5A26 26 0 0 0 17 5c-3 0-4 1.7-4 4v2h-3v3h3v8H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Z"/>
+            </svg>
+          </a>
+          <a aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <rect x="1" y="4" width="22" height="16" rx="4"/>
+              <path d="m10 8 6 4-6 4Z" fill="#f5f5f5"/>
+            </svg>
+          </a>
         </div>
       </div>
     </footer>
   </div>
+
+  <script>
+    // To enable delivery, set the form's action to your endpoint
+    // and remove this preview-only listener.
+    document.querySelector("#contact-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const note = document.querySelector("#form-note");
+      note.textContent = "This form isn’t connected yet. Your message wasn’t sent.";
+      note.hidden = false;
+    });
+  </script>
 </body>
 </html>
