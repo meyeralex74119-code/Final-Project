@@ -300,9 +300,9 @@
     .hours { margin: 20px auto 0; text-align: center; }
     .hours h2 { font-size: clamp(1.75rem, 3vw, 2.2rem); }
     table {
-      width: 100%;
+      width: 350%;
       max-width: 765px;
-      margin: 26px auto 0;
+      margin: 26px auto 0; text-align: center;
       border-collapse: collapse;
       table-layout: fixed;
       background: white;
