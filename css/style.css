@@ -302,7 +302,7 @@
     table {
       width: 350%;
       max-width: 765px;
-      margin: 26px auto 0; text-align: center;
+      margin: 60px auto 0; box-align: start;
       border-collapse: collapse;
       table-layout: fixed;
       background: white;
