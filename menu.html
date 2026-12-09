@@ -1,15 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Hearth & Crust Butter Bread Co - Our Dessert Menu</title>
   <link href="css/style.css" rel="stylesheet" />
 </head>
 <body>
-
-  <div class="page-frame">
-    <main class="main-canvas">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"
+       xmlns="http://www.w3.org/2000/svg">
+    <symbol id="wheat" viewBox="-4 -4 118 148">
+      <path fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"
+        stroke-linecap="round"
+        d="M45.9 58.9C45.9 58.9 10.2 23.7 44.8 0
+           C44.8 0 81.7 24.6 52.3 53.4
+           C68.3 40.1 108.3 8.6 108.3 30.4
+           C108.3 57.7 45.9 58.9 45.9 58.9
+           L48.8 76.6V78.8
+           C48.8 78.8 84.9 37.8 103.3 57.3
+           C121.7 76.9 48.8 78.8 48.8 78.8L44.8 95.5
+           C44.8 95.5 94.4 61.5 108.3 95.5
+           C122.2 129.4 44.8 95.5 44.8 95.5
+           C23.1 110.2 -11.9 94.8 4.2 76.6
+           C20.2 58.3 44.8 95.5 44.8 95.5
+           L48.8 78.8V76.6
+           C48.8 76.6 -16.9 50.3 4.2 35.6
+           C25.3 20.8 48.8 76.6 48.8 76.6
+           L45.9 58.9Z M44.8 95.5L48.8 140"/>
+    </symbol>
+  </svg>
+  <div class="page">
       <header class="topbar">
       <a class="brand" href="home.html">
         <svg aria-hidden="true"><use href="#wheat"/></svg>
@@ -26,14 +46,10 @@
       </nav>
     </header>
 
+      <main>
       <section>
         <div class="section-title">
           <h2>Our Dessert Menu</h2>
-          <div class="divider">
-            <svg viewBox="0 0 24 24">
-              <path d="M12 21V5M12 9c-3-3-6-2-6 1s3 3 6 1M12 9c3-3 6-2 6 1s-3 3-6 1M12 14c-4-3-7-2-7 1s3 3 7 1M12 14c4-3 7-2 7 1s-3 3-7 1" />
-            </svg>
-          </div>
         </div>
 
         <div class="content">
@@ -48,11 +64,11 @@
           </article>
           
           <article class="card">
-            <img src="images/images 4 (1).jpg" alt="Blueberry Bread" />
+            <img src="images/bread (6) 1.jpg" alt="Blueberry Bread" />
             <div class="card copy">
             <h3>Blueberry Bread</h3>
             <p>Moist, tender quick bread baked with plump wild blueberries and a hint of lemon.</p>
-            <strong>$4.50</strong>
+            <strong>$5.00</strong>
             </div>
           </article>
 
@@ -61,7 +77,7 @@
             <div class="card copy">
             <h3>Bread Pudding</h3>
             <p>Warm brioche baked in vanilla bean custard and finished with caramel drizzle.</p>
-            <strong>$6.00</strong>
+            <strong>$5.00</strong>
             </div>
           </article>
 
@@ -70,7 +86,7 @@
             <div class="card copy">
             <h3>Cheesecake</h3>
             <p>Classic creamy vanilla cheesecake on a crisp golden graham cracker crust.</p>
-            <strong>$6.50</strong>
+            <strong>$7.00</strong>
             </div>
           </article>
 
@@ -91,15 +107,18 @@
             <strong>$7.00</strong>
             </div>
           </article>
+
+
+          
         </main>
-      
-      
+            
       <footer>
       <div>
         <a class="brand" href="home.html">
           <svg aria-hidden="true"><use href="#wheat"/></svg>
           <span>
             <span class="brand-name">HEARTH &amp; CRUST</span>
+            <div></div>
             <span class="brand-tag">BUTTER BREAD.CO</span>
           </span>
         </a>
